@@ -54,5 +54,5 @@
 | :user2_id | :integer   | null: false               |
 
 * index on: ```:user1_id```, ```:user2_id```
-* index on pair of ```:user1_id``` and ```:user2_id```
+* index and unique on pair of ```:user1_id``` and ```:user2_id```
 * foreign keys: ```user1_id```, ```user2_id```
