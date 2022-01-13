@@ -19,6 +19,7 @@
 | :owner_id | :integer   | null: false               |
 
 * index on: ```:name```, ```:owner_id```
+* foreign keys: ```:owner_id```
 
 ### ```channels```
 
@@ -30,7 +31,17 @@
 
 * index on: ```:name```, ```:server_id```
 * unique ```:name``` within scope of ```:server_id```
+* foreign keys: ```:server_id```
 
 ### ```messages```
+
+| column:    | data_type: | details:                  |
+|------------|------------|---------------------------|
+| :id        | :integer   | null: false, unique: true |
+| :body      | :text      | null: false               |
+| :author_id | :integer   | null: false               |
+
+* index on: ```:author_id```
+* foreign keys: ```:author_id```
 
 ### ```direct_messages```
