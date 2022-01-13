@@ -35,14 +35,16 @@
 
 ### ```messages```
 
-| column:    | data_type: | details:                  |
-|------------|------------|---------------------------|
-| :id        | :integer   | null: false, unique: true |
-| :body      | :text      | null: false               |
-| :author_id | :integer   | null: false               |
+| column:     | data_type: | details:                  |
+|-------------|------------|---------------------------|
+| :id         | :integer   | null: false, unique: true |
+| :body       | :text      | null: false               |
+| :author_id  | :integer   | null: false               |
+| :server_id  | :integer   | null: false               |
+| :channel_id | :integer   | null: false               |
 
-* index on: ```:author_id```
-* foreign keys: ```:author_id```
+* index on: ```:author_id```, ```:server_id```, ```:channel_id```
+* foreign keys: ```:author_id```, ```:server_id```, ```:channel_id```
 
 ### ```direct_messages```
 
