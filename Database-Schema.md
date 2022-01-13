@@ -45,3 +45,14 @@
 * foreign keys: ```:author_id```
 
 ### ```direct_messages```
+
+| column:   | data_type: | details:                  |
+|-----------|------------|---------------------------|
+| :id       | :integer   | null: false, unique: true |
+| :body     | :text      | null: false               |
+| :user1_id | :integer   | null: false               |
+| :user2_id | :integer   | null: false               |
+
+* index on: ```:user1_id```, ```:user2_id```
+* index on pair of ```:user1_id``` and ```:user2_id```
+* foreign keys: ```user1_id```, ```user2_id```
