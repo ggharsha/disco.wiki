@@ -1,20 +1,34 @@
+### Components
+
+* `Root`
+  * `App`
+    * `ServerNavBar`
+      * `Server`
+    * `ProfileNavBar`
+    * `< Main Component >`
+
+### Frontend Routes
+
 `/`
 * splash page
 
-`/signup`
+`/register`
 * registration page
 
 `/login`
 * login page
 
-`/channels/:channelId`
+`/app`
+* loading page
+
+`/channels/@me`
+* home page containing:
+  * DMs
+  * friend list
+
+`/channels/@me/:directMessageId`
+* DM show page
+
+`/channels/:serverId/:channelId`
 * channel show page
-
-`/messages`
-* direct message index
-
-`/messages/:messageId`
-* direct message show page
-
-`/discovery`
-* server index page 
+  * params contain server ID and channel ID
