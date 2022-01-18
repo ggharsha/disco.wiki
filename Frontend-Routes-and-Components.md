@@ -10,25 +10,22 @@
 ### Frontend Routes
 
 `/`
-* splash page
+splash page
 
 `/register`
-* registration page
+registration page
 
 `/login`
-* login page
+login page
 
 `/app`
-* loading page
+loading page
 
 `/channels/@me`
-* home page containing:
-  * DMs
-  * friend list
+home page containing: DMs, friend list, user settings
 
 `/channels/@me/:directMessageId`
-* DM show page
+DM show page containing: DM, DM nav, server nav, user nav
 
 `/channels/:serverId/:channelId`
-* channel show page
-  * params contain server ID and channel ID
+channel show page containing: channel nav, server nav, user nav
