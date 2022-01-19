@@ -13,6 +13,7 @@
 
 * index and uniqueness constraint on ```[:username, :tag]```
 * ```password``` has a minimum length of 8 characters
+* ```:tag``` limited to integers despite being a string
 * will figure out avatar after
 
 ### ```friendships```
