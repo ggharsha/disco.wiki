@@ -48,11 +48,13 @@
 | :id           | :integer  | not null, primary key          |
 | :server_id    | :integer  | not null, indexed, foreign key |
 | :channel_name | :string   | not null, indexed              |
+| :channel_type | :string   | not null                       |
 | :created_at   | :datetime | not null                       |
 | :updated_at   | :datetime | not null                       |
 
 * ```:server_id``` references ```servers```
 * ```:channel_name``` is unique with reference to ```:server_id```'s scope
+* ```:channel_type``` can be either "direct_message" or "channel"
 
 ### ```memberships```
 
@@ -67,4 +69,19 @@
 * ```:user_id``` references ```users```
 * ```:server_id``` references ```servers```
 
-STOPPED EDITING HERE
+### ```messages```
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| :id         | :integer  | not null, primary key          |
+| :sender_id  | :integer  | not null, indexed, foreign key |
+| :replied_id | :integer  | indexed, foreign key           |
+| :channel_id | :integer  | not null, indexed, foreign key |
+| :body       | :text     | not null                       |
+| :created_at | :datetime | not null                       |
+| :updated_at | :datetime | not null                       |
+
+* ```:sender_id``` references ```users```
+* ```:replied_id``` references ```messages```
+* ```:channel_id``` references ```channels``` (and can be either a channel or direct message)
+* ```:body``` will have limit to be determined later
