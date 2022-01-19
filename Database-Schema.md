@@ -1,4 +1,4 @@
-### ```:users```
+### ```users```
 
 | column name      | data type | details                    |
 |------------------|-----------|----------------------------|
@@ -15,7 +15,7 @@
 * ```password``` has a minimum length of 8 characters
 * will figure out avatar after
 
-### ```:friendships```
+### ```friendships```
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -25,10 +25,10 @@
 | :created_at | :datetime | not null                       |
 | :updated_at | :datetime | not null                       |
 
-* ```:user_id``` and ```:friend_id``` reference ```:users```
+* ```:user_id``` and ```:friend_id``` reference ```users```
 * index and uniqueness constraint on ```[:user_id, :friend_id]```
 
-### ```:servers```
+### ```servers```
 
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
@@ -39,9 +39,9 @@
 | :created_at  | :datetime | not null                       |
 | :updated_at  | :datetime | not null                       |
 
-* ```:owner_id``` references ```:users```
+* ```:owner_id``` references ```users```
 
-### ```:channels```
+### ```channels```
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
@@ -51,7 +51,7 @@
 | :created_at   | :datetime | not null                       |
 | :updated_at   | :datetime | not null                       |
 
-* ```:server_id``` references ```:servers```
+* ```:server_id``` references ```servers```
 * ```:channel_name``` is unique with reference to ```:server_id```'s scope
 
 STOPPED EDITING HERE
