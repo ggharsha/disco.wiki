@@ -41,19 +41,20 @@
 
 * ```:owner_id``` references ```:users```
 
+### ```:channels```
+
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| :id           | :integer  | not null, primary key          |
+| :server_id    | :integer  | not null, indexed, foreign key |
+| :channel_name | :string   | not null, indexed              |
+| :created_at   | :datetime | not null                       |
+| :updated_at   | :datetime | not null                       |
+
+* ```:server_id``` references ```:servers```
+* ```:channel_name``` is unique with reference to ```:server_id```'s scope
+
 STOPPED EDITING HERE
-
-### ```channels```
-
-| column:    | data_type: | details:                  |
-|------------|------------|---------------------------|
-| :id        | :integer   | null: false, unique: true |
-| :name      | :string    | null: false               |
-| :server_id | :integer   | null: false               |
-
-* index on: ```:name```, ```:server_id```
-* unique ```:name``` within scope of ```:server_id```
-* foreign keys: ```:server_id```
 
 ### ```messages```
 
