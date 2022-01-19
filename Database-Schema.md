@@ -1,14 +1,34 @@
 ### ```users```
 
-| column:          | data_type: | details:                  |
-|------------------|------------|---------------------------|
-| :id              | :integer   | null: false, unique: true |
-| :email           | :string    | null: false, unique: true |
-| :username        | :string    | null: false, unique: true |
-| :password_digest | :string    | null: false               |
-| :session_token   | :string    | null: false, unique: true |
+| column name      | data type | details                    |
+|------------------|-----------|----------------------------|
+| :id              | :string   | not null, primary key      |
+| :username        | :string   | not null                   |
+| :tag             | :string   | not null, min: 4           |
+| :email           | :string   | not null, indexed, unique  |
+| :password_digest | :string   | not null                   |
+| :session_token   | :string   | :not null, indexed, unique |
+| :created_at      | :datetime | not null                   |
+| :updated_at      | :datetime | not null                   |
 
-* index on: ```:email```, ```:username```, ```:session_token```
+* index and uniqueness constraint on ```[:username, :tag]```
+* ```password``` has a minimum length of 8 characters
+* will figure out avatar after
+
+### ```friendships```
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| :id         | :integer  | not null, primary key          |
+| :user_id    | :integer  | not null, indexed, foreign key |
+| :friend_id  | :integer  | not null, indexed, foreign key |
+| :created_at | :datetime | not null                       |
+| :updated_at | :datetime | not null                       |
+
+* ```:user_id``` and ```:friend_id``` reference ```:users```
+* index and uniqueness constraint on ```[:user_id, :friend_id]```
+
+STOPPED EDITING HERE
 
 ### ```servers```
 
