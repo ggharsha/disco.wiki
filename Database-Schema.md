@@ -40,6 +40,7 @@
 | :updated_at  | :datetime | not null                       |
 
 * ```:owner_id``` references ```users```
+* will need to figure out server avatar as well
 
 ### ```channels```
 
@@ -71,17 +72,19 @@
 
 ### ```messages```
 
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| :id         | :integer  | not null, primary key          |
-| :sender_id  | :integer  | not null, indexed, foreign key |
-| :replied_id | :integer  | indexed, foreign key           |
-| :channel_id | :integer  | not null, indexed, foreign key |
-| :body       | :text     | not null                       |
-| :created_at | :datetime | not null                       |
-| :updated_at | :datetime | not null                       |
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| :id           | :integer  | not null, primary key          |
+| :sender_id    | :integer  | not null, indexed, foreign key |
+| :replied_id   | :integer  | indexed, foreign key           |
+| :channel_id   | :integer  | not null, indexed, foreign key |
+| :message_type | :string   | not null                       |
+| :body         | :text     | not null                       |
+| :created_at   | :datetime | not null                       |
+| :updated_at   | :datetime | not null                       |
 
 * ```:sender_id``` references ```users```
 * ```:replied_id``` references ```messages```
 * ```:channel_id``` references ```channels``` (and can be either a channel or direct message)
 * ```:body``` will have limit to be determined later
+* ```:message_type``` will either be "direct_message" or "channel_message"
