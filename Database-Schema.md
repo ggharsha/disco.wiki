@@ -54,30 +54,17 @@
 * ```:server_id``` references ```servers```
 * ```:channel_name``` is unique with reference to ```:server_id```'s scope
 
+### ```memberships```
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| :id         | :integer  | not null, primary key          |
+| :user_id    | :integer  | not null, indexed, foreign key |
+| :server_id  | :integer  | not null, indexed, foreign key |
+| :created_at | :datetime | not null                       |
+| :updated_at | :datetime | not null                       |
+
+* ```:user_id``` references ```users```
+* ```:server_id``` references ```servers```
+
 STOPPED EDITING HERE
-
-### ```messages```
-
-| column:     | data_type: | details:                  |
-|-------------|------------|---------------------------|
-| :id         | :integer   | null: false, unique: true |
-| :body       | :text      | null: false               |
-| :author_id  | :integer   | null: false               |
-| :server_id  | :integer   | null: false               |
-| :channel_id | :integer   | null: false               |
-
-* index on: ```:author_id```, ```:server_id```, ```:channel_id```
-* foreign keys: ```:author_id```, ```:server_id```, ```:channel_id```
-
-### ```direct_messages```
-
-| column:   | data_type: | details:                  |
-|-----------|------------|---------------------------|
-| :id       | :integer   | null: false, unique: true |
-| :body     | :text      | null: false               |
-| :user1_id | :integer   | null: false               |
-| :user2_id | :integer   | null: false               |
-
-* index on: ```:user1_id```, ```:user2_id```
-* index and unique on pair of ```:user1_id``` and ```:user2_id```
-* foreign keys: ```user1_id```, ```user2_id```
