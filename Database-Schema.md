@@ -1,4 +1,4 @@
-### ```users```
+### ```:users```
 
 | column name      | data type | details                    |
 |------------------|-----------|----------------------------|
@@ -15,7 +15,7 @@
 * ```password``` has a minimum length of 8 characters
 * will figure out avatar after
 
-### ```friendships```
+### ```:friendships```
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -28,18 +28,20 @@
 * ```:user_id``` and ```:friend_id``` reference ```:users```
 * index and uniqueness constraint on ```[:user_id, :friend_id]```
 
+### ```:servers```
+
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| :id          | :integer  | not null, primary key          |
+| :owner_id    | :integer  | not null, foreign key, indexed |
+| :server_name | :string   | not null, indexed              |
+| :public      | :boolean  | not null                       |
+| :created_at  | :datetime | not null                       |
+| :updated_at  | :datetime | not null                       |
+
+* ```:owner_id``` references ```:users```
+
 STOPPED EDITING HERE
-
-### ```servers```
-
-| column:   | data_type: | details:                  |
-|-----------|------------|---------------------------|
-| :id       | :integer   | null: false, unique: true |
-| :name     | :string    | null: false               |
-| :owner_id | :integer   | null: false               |
-
-* index on: ```:name```, ```:owner_id```
-* foreign keys: ```:owner_id```
 
 ### ```channels```
 
