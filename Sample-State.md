@@ -1,6 +1,6 @@
 ```js
 {
-	entities: {
+    entities: {
 		users: {
 			5: {
 				id: 5, // currentUser
