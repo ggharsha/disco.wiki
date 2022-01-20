@@ -90,8 +90,7 @@
 		        senderId: 5,
 		        repliedId: 2939,
 		        body: 'no lol'
-		    }
-        }
+		}
 	},
     ui: {
 		modal: '...'
