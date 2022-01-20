@@ -45,26 +45,56 @@
 				public: true
 			}
 		},
-        channels: {
+        channels: { // channels of the servers currentUser is in
 	        909: {
 		        id: 909,
+		        serverId: 38,
+		        channelName: 'Alvin Fanclub'
 	        }, 
 	        128: {
 		        id: 128,
+		        serverId: 38,
+		        channelName: 'general'
 	        }, 
 	        217 {
 		        id: 217,
+		        serverId: 22,
+		        channelName: 'general'
 	        }
         },
-        memberships: {
+        messages: { // messages in servers currentUser is in
+	        4323: {
+		        id: 4323,
+		        senderId: 677,
+		        repliedId: null,
+		        channelId: 217,
+		        body: "what's up"
+	        }, 
+	        5000: {
+		        id: 5000,
+		        senderId: 42,
+		        repliedId: 4323,
+		        channelId: 217,
+		        body: "nm"
+	        }
         },
-        messages: {
-        },
-        dms: {
+        dms: { // DMs of currentUser
+	        2939: {
+		        id: 2939,
+		        senderId: 22,
+		        repliedId: null,
+		        body: 'can you help with the hw?'
+	        },
+	        4000: {
+		        id: 4000,
+		        senderId: 5,
+		        repliedId: 2939,
+		        body: 'no lol'
+		    }
         }
 	},
     ui: {
-		modal: 
+		modal: '...'
 	},
     session: { // logged in user stored here
 		currentUserId: 5
