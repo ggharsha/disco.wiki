@@ -2,8 +2,8 @@
 {
     entities: {
 		users: {
-			5: {
-				id: 5, // currentUser
+			5: { // currentUser
+				id: 5, 
 				handle: 'NewUser#0001',
 				email: 'NewEmail@bmail.com',
 				avatar: 'website.com/default_egg.png',
