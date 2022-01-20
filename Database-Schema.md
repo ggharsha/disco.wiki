@@ -45,16 +45,17 @@
 
 ### ```channels```
 
-| column name   | data type | details                        |
-|---------------|-----------|--------------------------------|
-| :id           | :integer  | not null, primary key          |
-| :server_id    | :integer  | not null, indexed, foreign key |
-| :channel_name | :string   | not null, indexed              |
-| :channel_type | :string   | not null                       |
-| :created_at   | :datetime | not null                       |
-| :updated_at   | :datetime | not null                       |
+| column name   | data type | details                |
+|---------------|-----------|------------------------|
+| :id           | :integer  | not null, primary key  |
+| :server_id    | :integer  | indexed, foreign key   |
+| :channel_name | :string   | not null, indexed      |
+| :channel_type | :string   | not null               |
+| :created_at   | :datetime | not null               |
+| :updated_at   | :datetime | not null               |
 
 * ```:server_id``` references ```servers```
+  * no not null constraint so that channels can either be in a server or be a direct message
 * ```:channel_name``` is unique with reference to ```:server_id```'s scope
 * ```:channel_type``` can be either "direct_message" or "channel"
 
