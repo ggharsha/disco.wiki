@@ -1,5 +1,7 @@
 # MVP List
 
+Disco is an app for gamers to chat with one another in real-time, with dedicated servers, channels, and direct messages!
+
 ### 1. Hosting on Heroku (est. 1 day, 1/24/21)
 * Website will be successfully hosted on Heroku
 
