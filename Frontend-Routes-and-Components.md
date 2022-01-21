@@ -12,7 +12,8 @@
 `/`
 splash page
 
-### ```auth routes```
+Auth Routes
+***
 
 `/register`
 * registration page
@@ -20,7 +21,8 @@ splash page
 `/login`
 * login page
 
-### ```protected routes```
+Protected Routes
+***
 
 `/app`
 * loading page
