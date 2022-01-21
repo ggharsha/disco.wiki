@@ -13,7 +13,6 @@
 splash page
 
 Auth Routes
-***
 
 `/register`
 * registration page
@@ -22,7 +21,6 @@ Auth Routes
 * login page
 
 Protected Routes
-***
 
 `/app`
 * loading page
