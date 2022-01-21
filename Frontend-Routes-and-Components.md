@@ -10,9 +10,9 @@
 ### Frontend Routes
 
 `/`
-splash page
+* splash page
 
-Auth Routes
+**Auth Routes**
 
 `/register`
 * registration page
@@ -20,7 +20,7 @@ Auth Routes
 `/login`
 * login page
 
-Protected Routes
+**Protected Routes**
 
 `/app`
 * loading page
