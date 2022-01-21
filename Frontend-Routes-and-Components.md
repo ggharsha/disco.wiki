@@ -1,4 +1,4 @@
-### Components
+## Components
 
 * `Root`
   * `App`
@@ -7,7 +7,7 @@
     * `ProfileNavBar`
     * `< Main Component >`
 
-### Frontend Routes
+## Frontend Routes
 
 `/`
 * splash page
