@@ -2,7 +2,7 @@
 
 | column name      | data type | details                    |
 |------------------|-----------|----------------------------|
-| :id              | :string   | not null, primary key      |
+| :id              | :integer  | not null, primary key      |
 | :username        | :string   | not null                   |
 | :tag             | :string   | not null, min: 4           |
 | :email           | :string   | not null, indexed, unique  |
