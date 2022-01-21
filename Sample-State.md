@@ -99,8 +99,8 @@
     session: { // logged in user stored here
 		currentUserId: 5
 	},
-	errors: { // errors stored here
-		sessionErrors: ['Invalid credentials'] // session errors stored in this array
+    errors: { // errors stored here
+	sessionErrors: ['Invalid credentials'] // session errors stored in this array
 	}
 }
 ```
