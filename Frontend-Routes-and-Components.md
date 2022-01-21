@@ -12,20 +12,24 @@
 `/`
 splash page
 
-`/register`
-registration page
+```auth routes```
 
-`/login`
-login page
+* `/register`
+  * registration page
 
-`/app`
-loading page
+* `/login`
+  * login page
 
-`/channels/@me`
-home page containing: DMs, friend list, user settings
+```protected routes```
 
-`/channels/@me/:directMessageId`
-DM show page containing: DM, DM nav, server nav, user nav
+* `/app`
+  * loading page
 
-`/channels/:serverId/:channelId`
-channel show page containing: channel nav, server nav, user nav
+* `/channels/@me`
+  * home page containing: DMs, friend list, user settings
+
+* `/channels/@me/:directMessageId`
+  * DM show page containing: DM, DM nav, server nav, user nav
+
+* `/channels/:serverId/:channelId`
+   * channel show page containing: channel nav, server nav, user nav
